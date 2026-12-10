@@ -307,16 +307,16 @@
     "url": "https://demo-e.cloud.eramba.org/api/projects/index",
     "icon": "https://icons.duckduckgo.com/ip3/demo-e.cloud.eramba.org.ico",
     "slug": "demo-enterprise-cloud-api",
-    "status": "down",
-    "uptime": "98.53%",
-    "uptimeDay": "99.97%",
-    "uptimeWeek": "99.81%",
-    "uptimeMonth": "93.82%",
-    "uptimeYear": "95.18%",
-    "time": 2227,
-    "timeDay": 830,
-    "timeWeek": 1010,
-    "timeMonth": 946,
+    "status": "up",
+    "uptime": "98.52%",
+    "uptimeDay": "93.41%",
+    "uptimeWeek": "98.88%",
+    "uptimeMonth": "93.60%",
+    "uptimeYear": "95.17%",
+    "time": 2222,
+    "timeDay": 1167,
+    "timeWeek": 1074,
+    "timeMonth": 966,
     "timeYear": 1468,
     "dailyMinutesDown": {
       "2025-12-14": 473,
@@ -382,7 +382,7 @@
       "2026-12-02": 115,
       "2026-12-05": 9,
       "2026-12-06": 9,
-      "2026-12-10": 0
+      "2026-12-10": 95
     }
   }
 ]
