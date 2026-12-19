@@ -260,17 +260,17 @@
     "url": "https://demo-e.cloud.eramba.org/login",
     "icon": "https://icons.duckduckgo.com/ip3/demo-e.cloud.eramba.org.ico",
     "slug": "demo-enterprise-cloud",
-    "status": "down",
+    "status": "up",
     "uptime": "99.37%",
-    "uptimeDay": "99.30%",
-    "uptimeWeek": "99.90%",
-    "uptimeMonth": "99.91%",
+    "uptimeDay": "98.66%",
+    "uptimeWeek": "99.81%",
+    "uptimeMonth": "99.89%",
     "uptimeYear": "98.86%",
-    "time": 501,
-    "timeDay": 266,
-    "timeWeek": 256,
+    "time": 499,
+    "timeDay": 271,
+    "timeWeek": 260,
     "timeMonth": 312,
-    "timeYear": 403,
+    "timeYear": 402,
     "dailyMinutesDown": {
       "2026-01-31": 473,
       "2026-02-09": 14,
@@ -300,7 +300,7 @@
       "2026-12-04": 9,
       "2026-12-05": 9,
       "2026-12-06": 9,
-      "2026-12-19": 10
+      "2026-12-19": 19
     }
   },
   {
@@ -308,17 +308,17 @@
     "url": "https://demo-e.cloud.eramba.org/api/projects/index",
     "icon": "https://icons.duckduckgo.com/ip3/demo-e.cloud.eramba.org.ico",
     "slug": "demo-enterprise-cloud-api",
-    "status": "down",
+    "status": "up",
     "uptime": "98.53%",
-    "uptimeDay": "99.33%",
-    "uptimeWeek": "99.73%",
-    "uptimeMonth": "99.17%",
+    "uptimeDay": "98.68%",
+    "uptimeWeek": "99.64%",
+    "uptimeMonth": "99.14%",
     "uptimeYear": "95.23%",
-    "time": 2077,
-    "timeDay": 746,
-    "timeWeek": 971,
-    "timeMonth": 1052,
-    "timeYear": 1348,
+    "time": 2073,
+    "timeDay": 933,
+    "timeWeek": 1018,
+    "timeMonth": 1064,
+    "timeYear": 1349,
     "dailyMinutesDown": {
       "2025-12-27": 473,
       "2026-01-08": 80,
@@ -385,7 +385,7 @@
       "2026-12-10": 188,
       "2026-12-12": 8,
       "2026-12-16": 18,
-      "2026-12-19": 9
+      "2026-12-19": 19
     }
   }
 ]
