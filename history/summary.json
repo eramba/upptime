@@ -59,11 +59,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/learning.eramba.org.ico",
     "slug": "eramba-web-api",
     "status": "up",
-    "uptime": "99.88%",
+    "uptime": "99.89%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "99.88%",
+    "uptimeYear": "99.89%",
     "time": 607,
     "timeDay": 257,
     "timeWeek": 354,
@@ -230,7 +230,7 @@
     "timeDay": 179,
     "timeWeek": 248,
     "timeMonth": 285,
-    "timeYear": 373,
+    "timeYear": 372,
     "dailyMinutesDown": {
       "2026-01-25": 18,
       "2026-02-04": 24,
@@ -259,17 +259,17 @@
     "url": "https://demo-e.cloud.eramba.org/login",
     "icon": "https://icons.duckduckgo.com/ip3/demo-e.cloud.eramba.org.ico",
     "slug": "demo-enterprise-cloud",
-    "status": "up",
+    "status": "down",
     "uptime": "99.37%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "99.71%",
+    "uptimeDay": "99.96%",
+    "uptimeWeek": "99.90%",
     "uptimeMonth": "99.87%",
     "uptimeYear": "98.85%",
     "time": 518,
-    "timeDay": 215,
-    "timeWeek": 1647,
-    "timeMonth": 673,
-    "timeYear": 429,
+    "timeDay": 180,
+    "timeWeek": 2402,
+    "timeMonth": 660,
+    "timeYear": 428,
     "dailyMinutesDown": {
       "2026-01-31": 473,
       "2026-02-09": 14,
@@ -299,7 +299,8 @@
       "2026-12-04": 9,
       "2026-12-05": 9,
       "2026-12-06": 9,
-      "2026-12-19": 29
+      "2026-12-19": 29,
+      "2026-12-26": 1
     }
   },
   {
@@ -307,17 +308,17 @@
     "url": "https://demo-e.cloud.eramba.org/api/projects/index",
     "icon": "https://icons.duckduckgo.com/ip3/demo-e.cloud.eramba.org.ico",
     "slug": "demo-enterprise-cloud-api",
-    "status": "up",
+    "status": "down",
     "uptime": "98.56%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "99.72%",
+    "uptimeDay": "99.97%",
+    "uptimeWeek": "99.90%",
     "uptimeMonth": "99.12%",
     "uptimeYear": "95.23%",
-    "time": 2021,
-    "timeDay": 698,
-    "timeWeek": 1564,
-    "timeMonth": 1183,
-    "timeYear": 1297,
+    "time": 2013,
+    "timeDay": 484,
+    "timeWeek": 1955,
+    "timeMonth": 1166,
+    "timeYear": 1295,
     "dailyMinutesDown": {
       "2025-12-27": 473,
       "2026-01-08": 80,
@@ -384,7 +385,8 @@
       "2026-12-10": 188,
       "2026-12-12": 8,
       "2026-12-16": 18,
-      "2026-12-19": 29
+      "2026-12-19": 29,
+      "2026-12-26": 0
     }
   }
 ]
