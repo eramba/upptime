@@ -1,7 +1,7 @@
 url: https://demo-e.cloud.eramba.org/api/projects/index
-status: down
-code: 500
-responseTime: 195
-lastUpdated: 2027-01-02T07:36:16.479Z
+status: up
+code: 200
+responseTime: 1570
+lastUpdated: 2027-01-02T07:45:31.086Z
 startTime: 2022-10-17T10:04:57.000Z
 generator: Upptime <https://github.com/upptime/upptime>
