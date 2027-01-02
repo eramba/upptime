@@ -1,7 +1,7 @@
 url: https://demo-e.cloud.eramba.org/login
-status: up
-code: 200
-responseTime: 306
-lastUpdated: 2027-01-01T23:00:41.279Z
+status: down
+code: 500
+responseTime: 144
+lastUpdated: 2027-01-02T07:36:01.891Z
 startTime: 2022-10-14T11:58:20.000Z
 generator: Upptime <https://github.com/upptime/upptime>
